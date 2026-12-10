@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Evaluating AI Systems: a small support bot pointing at a checklist next to a rowing machine and a kettlebell" width="100%">
 </p>
 
-# Evaluating AI Systems
+# Evaluating AI Systems Saquib's Copy
 
 The companion repo for my AI evals course. Everything from the video is here, with exercises so you can follow along and make it stick.
 
